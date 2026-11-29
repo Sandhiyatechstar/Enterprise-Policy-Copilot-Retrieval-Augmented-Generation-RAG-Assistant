@@ -17,6 +17,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.retrieval.chunking import (
+    build_retrieval_text,
     fixed_size_chunk,
     chunk_policy_section,
     chunk_policy_dataset,
@@ -540,6 +541,55 @@ class TestSentenceWindowChunking(unittest.TestCase):
         self.assertIn("Mr. Davis", sentences[1][2])
         self.assertIn("version 2.1", sentences[2][2])
         self.assertIn("vs.", sentences[2][2])
+
+
+class TestRetrievalTextEnrichment(unittest.TestCase):
+    """Test suite for retrieval text enrichment across tabular and narrative chunks."""
+
+    def test_retrieval_text_enrichment_for_table_chunk(self):
+        """Verify document title and section heading are included in retrieval_text for table chunk."""
+        table_text = (
+            "| Expense Type | Daily Limit | Receipt Required |\n"
+            "| --- | --- | --- |\n"
+            "| Breakfast | $20.00 | No |\n"
+            "| Lunch | $30.00 | No |\n"
+            "| Dinner | $50.00 | Yes |"
+        )
+        metadata = {
+            "doc_id": "POL-TE-002",
+            "document_title": "Travel and Expense Policy",
+            "section_heading": "2. Expense Reimbursement Schedule",
+            "version": "1.5",
+            "effective_date": "2025-03-15",
+        }
+        chunks = section_aware_chunk(table_text, metadata=metadata)
+        self.assertEqual(len(chunks), 1)
+        chk = chunks[0]
+
+        # 1. Original chunk_text and metadata remain strictly unmodified
+        self.assertEqual(chk["chunk_text"], table_text)
+        self.assertEqual(chk["doc_id"], "POL-TE-002")
+        self.assertEqual(chk["document_title"], "Travel and Expense Policy")
+        self.assertEqual(chk["section_heading"], "2. Expense Reimbursement Schedule")
+
+        # 2. retrieval_text contains title, heading, and table content
+        self.assertIn("retrieval_text", chk)
+        ret_text = chk["retrieval_text"]
+        self.assertIn("Travel and Expense Policy", ret_text)
+        self.assertIn("2. Expense Reimbursement Schedule", ret_text)
+        self.assertIn("Dinner", ret_text)
+        self.assertIn("$50.00", ret_text)
+
+        # 3. Verify deduplication if title/heading is already present
+        already_contextualized = "Travel and Expense Policy - 2. Expense Reimbursement Schedule\n\n" + table_text
+        dedup_text = build_retrieval_text(
+            already_contextualized,
+            document_title="Travel and Expense Policy",
+            section_heading="2. Expense Reimbursement Schedule",
+        )
+        self.assertEqual(dedup_text, already_contextualized)
+        self.assertEqual(dedup_text.count("Travel and Expense Policy"), 1)
+        self.assertEqual(dedup_text.count("2. Expense Reimbursement Schedule"), 1)
 
 
 if __name__ == "__main__":

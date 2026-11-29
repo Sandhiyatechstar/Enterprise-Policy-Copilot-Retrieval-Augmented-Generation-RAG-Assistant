@@ -46,6 +46,52 @@ def _create_deterministic_chunk_id(
     return f"{doc_id}_{clean_heading}_{prefix}{chunk_index:02d}"
 
 
+def build_retrieval_text(
+    chunk_text: str,
+    document_title: str = "",
+    section_heading: str = "",
+) -> str:
+    """Construct retrieval-enriched text including document title and section heading context.
+
+    Ensures sparse (BM25) and dense vector representations capture hierarchical
+    document and section context without altering the underlying raw chunk content.
+    Avoids duplicate prefixes if the title or heading is already present in the text.
+
+    Parameters:
+        chunk_text (str): The raw chunk text content.
+        document_title (str, optional): Title of the parent document.
+        section_heading (str, optional): Heading of the source section.
+
+    Returns:
+        str: Enriched text for indexing and embedding, or raw chunk_text if already contextualized.
+    """
+    if not isinstance(chunk_text, str):
+        return ""
+
+    raw_text = chunk_text.strip()
+    if not raw_text:
+        return ""
+
+    text_lower = raw_text.lower()
+    prefix_parts: List[str] = []
+
+    clean_title = (document_title or "").strip()
+    if clean_title and clean_title.lower() not in text_lower:
+        prefix_parts.append(clean_title)
+
+    clean_sec = (section_heading or "").strip()
+    if clean_sec and clean_sec.lower() not in text_lower:
+        # Avoid duplicating if section heading is identical to title
+        if not clean_title or clean_sec.lower() != clean_title.lower():
+            prefix_parts.append(clean_sec)
+
+    if prefix_parts:
+        header = " - ".join(prefix_parts)
+        return f"{header}\n\n{raw_text}"
+
+    return raw_text
+
+
 # =============================================================================
 # STRATEGY 1: FIXED-SIZE CHARACTER CHUNKING (Stage 2)
 # =============================================================================
@@ -118,6 +164,7 @@ def fixed_size_chunk(
         chunk_text = text[start_char:end_char]
 
         chunk_id = _create_deterministic_chunk_id(doc_id, sec_heading, chunk_index, prefix="chk")
+        retrieval_text = build_retrieval_text(chunk_text, doc_title, sec_heading)
 
         chunks.append({
             "chunk_id": chunk_id,
@@ -128,6 +175,7 @@ def fixed_size_chunk(
             "effective_date": effective_date,
             "chunk_index": chunk_index,
             "chunk_text": chunk_text,
+            "retrieval_text": retrieval_text,
             "start_char": start_char,
             "end_char": end_char,
         })
@@ -318,6 +366,7 @@ def section_aware_chunk(
         chunk_text = text[chunk_start:chunk_end]
 
         chunk_id = _create_deterministic_chunk_id(doc_id, sec_heading, chunk_index, prefix="secchk")
+        retrieval_text = build_retrieval_text(chunk_text, doc_title, sec_heading)
 
         chunks.append({
             "chunk_id": chunk_id,
@@ -328,6 +377,7 @@ def section_aware_chunk(
             "effective_date": effective_date,
             "chunk_index": chunk_index,
             "chunk_text": chunk_text,
+            "retrieval_text": retrieval_text,
             "start_char": chunk_start,
             "end_char": chunk_end,
         })
@@ -569,6 +619,7 @@ def sentence_window_chunk(
         chunk_text = text[start_char:end_char]
 
         chunk_id = _create_deterministic_chunk_id(doc_id, sec_heading, chunk_index, prefix="winchk")
+        retrieval_text = build_retrieval_text(chunk_text, doc_title, sec_heading)
 
         chunks.append({
             "chunk_id": chunk_id,
@@ -579,6 +630,7 @@ def sentence_window_chunk(
             "effective_date": effective_date,
             "chunk_index": chunk_index,
             "chunk_text": chunk_text,
+            "retrieval_text": retrieval_text,
             "start_char": start_char,
             "end_char": end_char,
             "sentence_count": end_idx - i,

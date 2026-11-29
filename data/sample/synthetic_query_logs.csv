@@ -1,0 +1,9 @@
+timestamp,employee_dept,office,query_text,old_keyword_search_clicked,ticket_raised_after
+2026-03-01T09:15:00Z,Engineering,New York,annual leave carry forward rules,True,False
+2026-03-01T10:20:00Z,Human Resources,London,how many days sick leave allowed,True,False
+2026-03-01T11:45:00Z,Sales,Chicago,dinner meal reimbursement limit for business travel,True,False
+2026-03-01T14:10:00Z,Engineering,Austin,remote work ergonomic chair allowance,True,False
+2026-03-01T16:05:00Z,Product,San Francisco,company policy on pet iguanas in office,False,True
+2026-03-02T08:30:00Z,Finance,Singapore,stock option vesting schedule for contractor,False,True
+2026-03-02T13:00:00Z,Marketing,Toronto,annual leave blackout dates end of quarter,True,False
+2026-03-02T15:22:00Z,Legal,London,who approves my leave request,True,False

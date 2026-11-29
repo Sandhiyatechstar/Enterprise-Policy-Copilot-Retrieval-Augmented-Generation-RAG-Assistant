@@ -22,6 +22,14 @@ logs/
 *confidential*
 *secret*
 
+# Generated Evaluation Reports & Real-Data Evaluation Outputs
+eval_reports/
+reports/
+data/reports/
+*_eval_report.json
+*_eval_report.csv
+!data/sample/
+
 # 4. Environment Variables & Secret Credentials
 .env
 .env.*

@@ -1,0 +1,83 @@
+[
+  {
+    "doc_id": "POL-AL-001",
+    "title": "Annual Leave Policy",
+    "owner": "HR Operations",
+    "version": "1.0",
+    "effective_from": "2023-01-01",
+    "status": "active",
+    "file_name": "annual_leave_v1.0.html"
+  },
+  {
+    "doc_id": "POL-AL-001",
+    "title": "Annual Leave Policy",
+    "owner": "HR Operations",
+    "version": "2.0",
+    "effective_from": "2024-06-01",
+    "status": "active",
+    "file_name": "annual_leave_v2.0.html"
+  },
+  {
+    "doc_id": "POL-AL-001",
+    "title": "Annual Leave Policy",
+    "owner": "HR Operations",
+    "version": "3.0",
+    "effective_from": "2027-01-01",
+    "status": "active",
+    "file_name": "annual_leave_v3.0.html"
+  },
+  {
+    "doc_id": "POL-AL-001",
+    "title": "Annual Leave Policy (Duplicate)",
+    "owner": "HR Operations",
+    "version": "2.0",
+    "effective_from": "2024-06-01",
+    "status": "active",
+    "file_name": "annual_leave_v2.0_copy.html"
+  },
+  {
+    "doc_id": "POL-TE-002",
+    "title": "Travel and Expense Policy",
+    "owner": "Finance Department",
+    "version": "1.5",
+    "effective_from": "2025-03-15",
+    "status": "active",
+    "file_name": "sample_expense_policy.docx"
+  },
+  {
+    "doc_id": "POL-RW-001",
+    "title": "Remote Work Policy",
+    "owner": "Workplace Strategy",
+    "version": "2.0",
+    "effective_from": "2025-02-01",
+    "status": "active",
+    "file_name": "sample_remote_work_policy.html"
+  },
+  {
+    "doc_id": "POL-SB-003",
+    "title": "Compensation and Salary Band Policy",
+    "owner": "Total Rewards",
+    "version": "3.0",
+    "effective_from": "2025-01-01",
+    "status": "active",
+    "file_name": "sample_salary_bands.xlsx"
+  },
+  {
+    "doc_id": "POL-SEC-004",
+    "title": "Information Security Policy",
+    "owner": "Information Security Office",
+    "version": "2.2",
+    "effective_from": "2025-04-01",
+    "status": "active",
+    "file_name": "sample_security_policy.pdf"
+  },
+  {
+    "doc_id": "POL-OLD-999",
+    "title": "Legacy Travel Policy (Archived)",
+    "owner": "Finance Department",
+    "version": "0.9",
+    "effective_from": "2019-01-01",
+    "status": "inactive",
+    "file_name": "legacy_travel_policy.docx"
+  }
+]

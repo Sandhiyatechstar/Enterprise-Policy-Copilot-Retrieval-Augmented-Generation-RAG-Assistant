@@ -1,0 +1,2802 @@
+{
+  "benchmark_info": {
+    "dataset": "data/sample/synthetic_eval_questions.json",
+    "total_questions": 18,
+    "evaluation_timestamp": "2026-11-24T07:28:37Z",
+    "notice": "SYNTHETIC DEVELOPMENT DATASET ONLY. DO NOT CONFLATE WITH OFFICIAL CLIENT TARGETS."
+  },
+  "summary_metrics": [
+    {
+      "Configuration": "Fixed-Size | BM25",
+      "Chunking Strategy": "Fixed-Size",
+      "Retriever": "BM25",
+      "Embedding Model": "N/A",
+      "Recall@5": 0.5833,
+      "MRR": 0.8241,
+      "Hit@5": 0.9444,
+      "Precision@5": 0.2444
+    },
+    {
+      "Configuration": "Fixed-Size | FAISS (minilm)",
+      "Chunking Strategy": "Fixed-Size",
+      "Retriever": "FAISS",
+      "Embedding Model": "minilm",
+      "Recall@5": 0.6944,
+      "MRR": 0.9167,
+      "Hit@5": 0.9444,
+      "Precision@5": 0.2778
+    },
+    {
+      "Configuration": "Fixed-Size | FAISS (mpnet)",
+      "Chunking Strategy": "Fixed-Size",
+      "Retriever": "FAISS",
+      "Embedding Model": "mpnet",
+      "Recall@5": 0.6806,
+      "MRR": 0.8935,
+      "Hit@5": 1.0,
+      "Precision@5": 0.2778
+    },
+    {
+      "Configuration": "Fixed-Size | Hybrid (minilm)",
+      "Chunking Strategy": "Fixed-Size",
+      "Retriever": "Hybrid",
+      "Embedding Model": "minilm",
+      "Recall@5": 0.6806,
+      "MRR": 0.9139,
+      "Hit@5": 1.0,
+      "Precision@5": 0.2778
+    },
+    {
+      "Configuration": "Fixed-Size | Hybrid (mpnet)",
+      "Chunking Strategy": "Fixed-Size",
+      "Retriever": "Hybrid",
+      "Embedding Model": "mpnet",
+      "Recall@5": 0.6528,
+      "MRR": 0.8907,
+      "Hit@5": 1.0,
+      "Precision@5": 0.2667
+    },
+    {
+      "Configuration": "Section-Aware | BM25",
+      "Chunking Strategy": "Section-Aware",
+      "Retriever": "BM25",
+      "Embedding Model": "N/A",
+      "Recall@5": 0.587,
+      "MRR": 0.7454,
+      "Hit@5": 0.9444,
+      "Precision@5": 0.3111
+    },
+    {
+      "Configuration": "Section-Aware | FAISS (minilm)",
+      "Chunking Strategy": "Section-Aware",
+      "Retriever": "FAISS",
+      "Embedding Model": "minilm",
+      "Recall@5": 0.7315,
+      "MRR": 0.8352,
+      "Hit@5": 0.9444,
+      "Precision@5": 0.3778
+    },
+    {
+      "Configuration": "Section-Aware | FAISS (mpnet)",
+      "Chunking Strategy": "Section-Aware",
+      "Retriever": "FAISS",
+      "Embedding Model": "mpnet",
+      "Recall@5": 0.7982,
+      "MRR": 0.8796,
+      "Hit@5": 0.9444,
+      "Precision@5": 0.4111
+    },
+    {
+      "Configuration": "Section-Aware | Hybrid (minilm)",
+      "Chunking Strategy": "Section-Aware",
+      "Retriever": "Hybrid",
+      "Embedding Model": "minilm",
+      "Recall@5": 0.6944,
+      "MRR": 0.8611,
+      "Hit@5": 0.8889,
+      "Precision@5": 0.3556
+    },
+    {
+      "Configuration": "Section-Aware | Hybrid (mpnet)",
+      "Chunking Strategy": "Section-Aware",
+      "Retriever": "Hybrid",
+      "Embedding Model": "mpnet",
+      "Recall@5": 0.7037,
+      "MRR": 0.8657,
+      "Hit@5": 0.9444,
+      "Precision@5": 0.3556
+    },
+    {
+      "Configuration": "Sentence-Window | BM25",
+      "Chunking Strategy": "Sentence-Window",
+      "Retriever": "BM25",
+      "Embedding Model": "N/A",
+      "Recall@5": 0.5509,
+      "MRR": 0.7454,
+      "Hit@5": 0.9444,
+      "Precision@5": 0.3444
+    },
+    {
+      "Configuration": "Sentence-Window | FAISS (minilm)",
+      "Chunking Strategy": "Sentence-Window",
+      "Retriever": "FAISS",
+      "Embedding Model": "minilm",
+      "Recall@5": 0.7269,
+      "MRR": 0.9074,
+      "Hit@5": 0.9444,
+      "Precision@5": 0.4444
+    },
+    {
+      "Configuration": "Sentence-Window | FAISS (mpnet)",
+      "Chunking Strategy": "Sentence-Window",
+      "Retriever": "FAISS",
+      "Embedding Model": "mpnet",
+      "Recall@5": 0.7361,
+      "MRR": 0.8907,
+      "Hit@5": 1.0,
+      "Precision@5": 0.4556
+    },
+    {
+      "Configuration": "Sentence-Window | Hybrid (minilm)",
+      "Chunking Strategy": "Sentence-Window",
+      "Retriever": "Hybrid",
+      "Embedding Model": "minilm",
+      "Recall@5": 0.6343,
+      "MRR": 0.8056,
+      "Hit@5": 0.8889,
+      "Precision@5": 0.3889
+    },
+    {
+      "Configuration": "Sentence-Window | Hybrid (mpnet)",
+      "Chunking Strategy": "Sentence-Window",
+      "Retriever": "Hybrid",
+      "Embedding Model": "mpnet",
+      "Recall@5": 0.6435,
+      "MRR": 0.8741,
+      "Hit@5": 1.0,
+      "Precision@5": 0.4
+    }
+  ],
+  "detailed_experiments": {
+    "Fixed-Size | BM25": {
+      "aggregate": {
+        "mean_recall_at_k": 0.5833,
+        "mrr": 0.8241,
+        "mean_hit_at_k": 0.9444,
+        "mean_precision_at_k": 0.2444,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_at_k": 0,
+          "precision_at_k": 0.0,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Fixed-Size | FAISS (minilm)": {
+      "aggregate": {
+        "mean_recall_at_k": 0.6944,
+        "mrr": 0.9167,
+        "mean_hit_at_k": 0.9444,
+        "mean_precision_at_k": 0.2778,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_at_k": 0,
+          "precision_at_k": 0.0,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Fixed-Size | FAISS (mpnet)": {
+      "aggregate": {
+        "mean_recall_at_k": 0.6806,
+        "mrr": 0.8935,
+        "mean_hit_at_k": 1.0,
+        "mean_precision_at_k": 0.2778,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.25,
+          "reciprocal_rank": 0.25,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Fixed-Size | Hybrid (minilm)": {
+      "aggregate": {
+        "mean_recall_at_k": 0.6806,
+        "mrr": 0.9139,
+        "mean_hit_at_k": 1.0,
+        "mean_precision_at_k": 0.2778,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.25,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.25,
+          "reciprocal_rank": 0.2,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Fixed-Size | Hybrid (mpnet)": {
+      "aggregate": {
+        "mean_recall_at_k": 0.6528,
+        "mrr": 0.8907,
+        "mean_hit_at_k": 1.0,
+        "mean_precision_at_k": 0.2667,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.2,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.25,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Section-Aware | BM25": {
+      "aggregate": {
+        "mean_recall_at_k": 0.587,
+        "mrr": 0.7454,
+        "mean_hit_at_k": 0.9444,
+        "mean_precision_at_k": 0.3111,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.25,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_at_k": 0,
+          "precision_at_k": 0.0,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.4,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Section-Aware | FAISS (minilm)": {
+      "aggregate": {
+        "mean_recall_at_k": 0.7315,
+        "mrr": 0.8352,
+        "mean_hit_at_k": 0.9444,
+        "mean_precision_at_k": 0.3778,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.2,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_at_k": 0,
+          "precision_at_k": 0.0,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Section-Aware | FAISS (mpnet)": {
+      "aggregate": {
+        "mean_recall_at_k": 0.7982,
+        "mrr": 0.8796,
+        "mean_hit_at_k": 0.9444,
+        "mean_precision_at_k": 0.4111,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_at_k": 0,
+          "precision_at_k": 0.0,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.2,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Section-Aware | Hybrid (minilm)": {
+      "aggregate": {
+        "mean_recall_at_k": 0.6944,
+        "mrr": 0.8611,
+        "mean_hit_at_k": 0.8889,
+        "mean_precision_at_k": 0.3556,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_at_k": 0,
+          "precision_at_k": 0.0,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_at_k": 0,
+          "precision_at_k": 0.0,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Section-Aware | Hybrid (mpnet)": {
+      "aggregate": {
+        "mean_recall_at_k": 0.7037,
+        "mrr": 0.8657,
+        "mean_hit_at_k": 0.9444,
+        "mean_precision_at_k": 0.3556,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.25,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_at_k": 0,
+          "precision_at_k": 0.0,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Sentence-Window | BM25": {
+      "aggregate": {
+        "mean_recall_at_k": 0.5509,
+        "mrr": 0.7454,
+        "mean_hit_at_k": 0.9444,
+        "mean_precision_at_k": 0.3444,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.8,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_at_k": 0,
+          "precision_at_k": 0.0,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.25,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.25,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.1667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Sentence-Window | FAISS (minilm)": {
+      "aggregate": {
+        "mean_recall_at_k": 0.7269,
+        "mrr": 0.9074,
+        "mean_hit_at_k": 0.9444,
+        "mean_precision_at_k": 0.4444,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.8,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.25,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_at_k": 0,
+          "precision_at_k": 0.0,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Sentence-Window | FAISS (mpnet)": {
+      "aggregate": {
+        "mean_recall_at_k": 0.7361,
+        "mrr": 0.8907,
+        "mean_hit_at_k": 1.0,
+        "mean_precision_at_k": 0.4556,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.2,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.8,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.25,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.1667,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Sentence-Window | Hybrid (minilm)": {
+      "aggregate": {
+        "mean_recall_at_k": 0.6343,
+        "mrr": 0.8056,
+        "mean_hit_at_k": 0.8889,
+        "mean_precision_at_k": 0.3889,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.8,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_at_k": 0,
+          "precision_at_k": 0.0,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 0.5,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.25,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.0,
+          "reciprocal_rank": 0.0,
+          "hit_at_k": 0,
+          "precision_at_k": 0.0,
+          "is_unanswerable": false
+        }
+      ]
+    },
+    "Sentence-Window | Hybrid (mpnet)": {
+      "aggregate": {
+        "mean_recall_at_k": 0.6435,
+        "mrr": 0.8741,
+        "mean_hit_at_k": 1.0,
+        "mean_precision_at_k": 0.4,
+        "total_questions": 18,
+        "answerable_questions": 18,
+        "unanswerable_questions": 0,
+        "k": 5
+      },
+      "per_question": [
+        {
+          "qid": "SYN-Q01",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q02",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q03",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q04",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q05",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q06",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q07",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.3333,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q08",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.8,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q09",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 0.2,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q10",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q11",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q12",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q13",
+          "k": 5,
+          "recall_at_k": 1.0,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.6,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q14",
+          "k": 5,
+          "recall_at_k": 0.6667,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.4,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q15",
+          "k": 5,
+          "recall_at_k": 0.5,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q16",
+          "k": 5,
+          "recall_at_k": 0.25,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q17",
+          "k": 5,
+          "recall_at_k": 0.3333,
+          "reciprocal_rank": 1.0,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        },
+        {
+          "qid": "SYN-Q18",
+          "k": 5,
+          "recall_at_k": 0.1667,
+          "reciprocal_rank": 0.2,
+          "hit_at_k": 1,
+          "precision_at_k": 0.2,
+          "is_unanswerable": false
+        }
+      ]
+    }
+  }
+}
