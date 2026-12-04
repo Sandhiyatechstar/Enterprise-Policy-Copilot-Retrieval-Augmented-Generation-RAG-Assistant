@@ -1,0 +1,146 @@
+[
+  {
+    "qid": "SYN-Q01",
+    "question": "How many days of paid annual leave are full-time employees entitled to each year?",
+    "relevant_doc_ids": ["POL-AL-001"],
+    "relevant_section_headings": ["Leave Entitlement"],
+    "evidence": "Eligible full-time employees are entitled to 18 working days of paid annual leave per calendar year.",
+    "question_type": "single_fact"
+  },
+  {
+    "qid": "SYN-Q02",
+    "question": "How many days of unused annual leave can an employee carry over, and what is the deadline to use them?",
+    "relevant_doc_ids": ["POL-AL-001"],
+    "relevant_section_headings": ["Leave Entitlement"],
+    "evidence": "Unused annual leave up to a maximum of 5 days may be carried forward to the following calendar year, but carried-forward days must be used before March 31.",
+    "question_type": "single_fact"
+  },
+  {
+    "qid": "SYN-Q03",
+    "question": "What is the continuous service requirement before an employee becomes eligible for annual leave?",
+    "relevant_doc_ids": ["POL-AL-001"],
+    "relevant_section_headings": ["Eligibility"],
+    "evidence": "All full-time employees who have completed a minimum of six months of continuous service with the organization are eligible for annual leave.",
+    "question_type": "single_fact"
+  },
+  {
+    "qid": "SYN-Q04",
+    "question": "Through which system must annual leave requests be submitted and how far in advance?",
+    "relevant_doc_ids": ["POL-AL-001"],
+    "relevant_section_headings": ["Application Procedure"],
+    "evidence": "Annual leave requests must be submitted through the internal Employee Self-Service portal at least 10 working days before the intended start date.",
+    "question_type": "keyword_based"
+  },
+  {
+    "qid": "SYN-Q05",
+    "question": "What advance notice is necessary if an employee wishes to take more than five consecutive days of vacation?",
+    "relevant_doc_ids": ["POL-AL-001"],
+    "relevant_section_headings": ["Application Procedure"],
+    "evidence": "Requests for leave exceeding 5 consecutive working days require at least 20 working days advance notice.",
+    "question_type": "semantic_paraphrase"
+  },
+  {
+    "qid": "SYN-Q06",
+    "question": "When are organizational blackout periods scheduled where annual leave is prohibited?",
+    "relevant_doc_ids": ["POL-AL-001"],
+    "relevant_section_headings": ["Blackout Periods and Restrictions"],
+    "evidence": "Annual leave may not be taken during designated organizational blackout periods, which include the final two weeks of each financial quarter and the first week of January.",
+    "question_type": "single_fact"
+  },
+  {
+    "qid": "SYN-Q07",
+    "question": "How many days in advance must a staff member submit a request to cancel or alter approved vacation days?",
+    "relevant_doc_ids": ["POL-AL-001"],
+    "relevant_section_headings": ["Cancellation and Modification"],
+    "evidence": "Approved annual leave may be cancelled or modified by submitting a revised request through the Employee Self-Service portal at least 5 working days before the original start date.",
+    "question_type": "informal_paraphrase"
+  },
+  {
+    "qid": "SYN-Q08",
+    "question": "How many paid sick days do full-time staff receive per year and can unused sick leave be rolled over?",
+    "relevant_doc_ids": ["POL-SL-002"],
+    "relevant_section_headings": ["Eligibility and Entitlement"],
+    "evidence": "Full-time employees are entitled to 12 days of paid sick leave per calendar year. Unused sick leave days do not carry forward to the next calendar year and will lapse on December 31.",
+    "question_type": "single_fact"
+  },
+  {
+    "qid": "SYN-Q09",
+    "question": "When and by what communication methods must an employee report an unexpected illness absence?",
+    "relevant_doc_ids": ["POL-SL-002"],
+    "relevant_section_headings": ["Notification Requirements"],
+    "evidence": "Employees must notify their direct supervisor of any sick leave absence before the start of the scheduled work shift or as soon as reasonably possible thereafter by phone call, SMS, or email.",
+    "question_type": "keyword_based"
+  },
+  {
+    "qid": "SYN-Q10",
+    "question": "After how many consecutive days of sick leave is a doctor's note or medical certificate mandatory?",
+    "relevant_doc_ids": ["POL-SL-002"],
+    "relevant_section_headings": ["Medical Documentation"],
+    "evidence": "A medical certificate from a registered medical practitioner is required for any sick leave absence exceeding 2 consecutive working days.",
+    "question_type": "semantic_paraphrase"
+  },
+  {
+    "qid": "SYN-Q11",
+    "question": "What documentation is required if an employee has been away sick for more than ten consecutive working days?",
+    "relevant_doc_ids": ["POL-SL-002"],
+    "relevant_section_headings": ["Extended Illness and Return to Work"],
+    "evidence": "Employees who are absent due to illness for more than 10 consecutive working days must provide a fitness-to-return certificate from their treating physician before resuming duties.",
+    "question_type": "single_fact"
+  },
+  {
+    "qid": "SYN-Q12",
+    "question": "What absence patterns trigger investigation for potential sick leave abuse?",
+    "relevant_doc_ids": ["POL-SL-002"],
+    "relevant_section_headings": ["Sick Leave Abuse and Disciplinary Action"],
+    "evidence": "Indicators of potential abuse include frequent absences on Mondays or Fridays, absences immediately preceding or following public holidays or approved annual leave, and repeated uncertified short-term absences.",
+    "question_type": "single_fact"
+  },
+  {
+    "qid": "SYN-Q13",
+    "question": "Who holds the authority to approve routine employee leave submissions?",
+    "relevant_doc_ids": ["POL-LA-003"],
+    "relevant_section_headings": ["Approval Authority"],
+    "evidence": "All leave requests must be approved by the employee's direct supervisor before the leave can be taken. If unavailable, authority is delegated to the next-level manager.",
+    "question_type": "semantic_paraphrase"
+  },
+  {
+    "qid": "SYN-Q14",
+    "question": "What is the response turnaround time for managers to review leave requests, and what occurs if they fail to reply?",
+    "relevant_doc_ids": ["POL-LA-003"],
+    "relevant_section_headings": ["Approval Timeline"],
+    "evidence": "Supervisors must respond to all leave requests within 3 working days of receipt. If the supervisor does not respond within 3 working days, the request is automatically escalated to the department head.",
+    "question_type": "single_fact"
+  },
+  {
+    "qid": "SYN-Q15",
+    "question": "What factors determine whether a supervisor will grant or decline a requested time-off period?",
+    "relevant_doc_ids": ["POL-LA-003"],
+    "relevant_section_headings": ["Approval Criteria"],
+    "evidence": "Leave requests must be evaluated based on: the employee's remaining leave balance, operational requirements and staffing levels, timing of submission relative to notice requirements, and previously approved leave for team members.",
+    "question_type": "informal_paraphrase"
+  },
+  {
+    "qid": "SYN-Q16",
+    "question": "In what central software repository must all time-off approvals, denials, and cancellations be maintained?",
+    "relevant_doc_ids": ["POL-LA-003"],
+    "relevant_section_headings": ["Record Keeping and Compliance"],
+    "evidence": "All leave requests, approvals, denials, and cancellations must be recorded in the centralized HR management system.",
+    "question_type": "keyword_based"
+  },
+  {
+    "qid": "SYN-Q17",
+    "question": "Can leave approval workflows be modified during major public health crises or natural disasters?",
+    "relevant_doc_ids": ["POL-LA-003"],
+    "relevant_section_headings": ["Exceptions and Special Circumstances"],
+    "evidence": "In exceptional circumstances, such as natural disasters, public health emergencies, or government-mandated lockdowns, the organization may temporarily modify leave approval procedures.",
+    "question_type": "single_fact"
+  },
+  {
+    "qid": "SYN-Q18",
+    "question": "If an employee falls ill right before planned annual vacation, what documentation and notification rules apply across policies?",
+    "relevant_doc_ids": ["POL-AL-001", "POL-SL-002"],
+    "relevant_section_headings": ["Application Procedure", "Medical Documentation"],
+    "evidence": "Annual leave procedures require advance notice through ESS, while medical documentation requires a certificate for absences exceeding 2 days, and sick leave abuse monitors absences adjacent to approved annual leave.",
+    "question_type": "multi_section_reasoning"
+  }
+]
